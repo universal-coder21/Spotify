@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #191414 0%, #1db954 100%);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-height: 100vh;
+}
+
+.left {
+    width: 25vw;
+    padding: 10px;
+    max-height: 100vh;
+    
+}
+
+.right {
+    width: 75vw;
+}
+
+.home ul li {
+    width: 14px;
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding-top: 14px;
+}
+
+.heading {
+    display: flex;
+    gap: 8px;
+    /* align-items: center; */
+    vertical-align: middle;
+    padding: 23px 14px;
+    font-weight: bold;
+}
+
+.library {
+    min-height: 80vh;
+    position: relative;
+}
+
+.list {
+    font-size: 38px !important;
+}
+
+
+.footer {
+    display: flex;
+    gap: 13px;
+    font-size: 8px;
+    position: absolute;
+    bottom: 15px;
+    padding: 10px 0;
+}
+
+.footer a {
+    color: rgb(245, 190, 190);
+}
+
+
+nav img {
+    width: 30px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to right, #1f1e1e, #021624)
+}
+
+.header>* {
+    padding: 20px;
+}
+
+.spotifyPlaylist {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.spotifyPlaylist h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 40px;
+    background: linear-gradient(45deg, #1db954, #1ed760);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.cardContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    padding: 0;
+    margin: 0;
+    max-height: none;
+    overflow-y: scroll;
+}
+
+.card {
+    max-width: none;
+    background: linear-gradient(145deg, #2a2a2a, #1a1a1a);
+    padding: 20px;
+    border-radius: 12px;
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card .bg {
+    display: block;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+.card>* {
+    padding-top: 10px;
+}
+
+.card h2,
+p {
+    text-align: center
+}
+
+.play {
+    position: absolute;
+    bottom: 91px;
+    right: 28px;
+    opacity: 0;
+    transition: all 1s ease-out;
+}
+
+.card:hover .play {
+    opacity: 1;
+}
